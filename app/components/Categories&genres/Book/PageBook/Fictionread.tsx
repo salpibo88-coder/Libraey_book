@@ -45,7 +45,7 @@ const books: Record<string, BookData> = {
     story: [
       {
         page: 1,
-        image: 'fect.jpg',
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXyolo70043bAcDCwSKFxkWyjyeAtAdg8IPgssoXlIoGmJv3s_8N7HigaM&s=10',
         imageAlt: 'A misty beach at dawn',
         heading: 'The Shore',
         text: [
@@ -55,7 +55,7 @@ const books: Record<string, BookData> = {
       },
       {
         page: 2,
-        image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80',
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpKNarAbfJa6lMk4F8VDA1EH6bggUSkldm2GoSnyCM1WjZunLVx08SEZOp&s=10',
         imageAlt: 'Starry fog over the ocean',
         heading: 'No Name',
         text: [
@@ -66,7 +66,7 @@ const books: Record<string, BookData> = {
       },
       {
         page: 3,
-        image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=80',
+        image: 'https://pdr-assets.b-cdn.net/essays/the-lost-city-of-dunwich/dunwich-lead.jpeg',
         imageAlt: 'A small fishing harbour town',
         heading: 'Duncarrow',
         text: [
@@ -76,7 +76,7 @@ const books: Record<string, BookData> = {
       },
       {
         page: 4,
-        image: 'https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=1200&q=80',
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSpdN9Z_RCLoPU7-Q4RHn2Ugv10agU1QMaYgY79ra3GJx6uSKRMyhJd1M&s=10',
         imageAlt: 'Villagers gathered outside a pub',
         heading: 'Theories',
         text: [
@@ -87,7 +87,7 @@ const books: Record<string, BookData> = {
       },
       {
         page: 5,
-        image: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80',
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSViseDTmqaefbaNZNzZpwuCW-H3rj62z4bsrB5AHyOvRMvB_0WGDpHblU&s=10',
         imageAlt: 'A small attic room with a harbour window',
         heading: 'The Room',
         text: [
@@ -97,7 +97,7 @@ const books: Record<string, BookData> = {
       },
       {
         page: 6,
-        image: 'https://images.unsplash.com/photo-1473177104440-ffee2f376098?auto=format&fit=crop&w=1200&q=80',
+        image: 'https://www.gutenberg.org/cache/epub/77224/images/img-024.jpg',
         imageAlt: 'Candlelight inside a stone cottage',
         heading: 'Fragments',
         text: [
@@ -108,7 +108,7 @@ const books: Record<string, BookData> = {
       },
       {
         page: 7,
-        image: 'https://images.unsplash.com/photo-1468818438311-4bab781ab9b8?auto=format&fit=crop&w=1200&q=80',
+        image: 'https://www.gutenberg.org/cache/epub/78561/images/134fp.jpg',
         imageAlt: 'Storm clouds approaching a coastline',
         heading: 'The Scar',
         text: [
@@ -119,7 +119,7 @@ const books: Record<string, BookData> = {
       },
       {
         page: 8,
-        image: 'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1200&q=80',
+        image: 'https://2.bp.blogspot.com/-POI-dzzTz9M/VWUsnqDatzI/AAAAAAAAOu8/mIQmzds5l_s/s400/mrsdisneyleith_poetsofthewight01.jpg',
         imageAlt: 'An old library with tall wooden shelves',
         heading: 'The Archive',
         text: [
@@ -141,7 +141,7 @@ const books: Record<string, BookData> = {
       },
       {
         page: 10,
-        image: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=1200&q=80',
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKi0PiAad-d6Jd84R5fxY9RWis_GK1Bep5IjaMgzCjz2vaMsCfj3rLCjk&s=10',
         imageAlt: 'The sea at sunset with golden light',
         heading: 'The Echo',
         text: [

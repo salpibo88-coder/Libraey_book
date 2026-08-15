@@ -20,16 +20,16 @@ export default function CoffeeLanding() {
       {/* Main Content */}
       <main className="w-full px-6 md:px-12 pt-0 pb-10 flex flex-col lg:flex-row items-center justify-center gap-12 min-h-auto">
         {/* Left: Images Container */}
-        <div className="flex-[1.5] w-full flex justify-center items-center gap-2">
+        <div className="flex-[1.5] w-full flex justify-center items-center gap-4">
           <img 
             src="https://static.wixstatic.com/media/d67721_7fe13dfe9dab464abc26240153522e9b~mv2.png/v1/crop/x_97,y_109,w_327,h_292/fill/w_205,h_183,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Love2Read%20Trademarked%20Logo%20(No%20Background)%20small%20trademark.png" 
             alt="Stack of books" 
-            className="w-[48%] max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl object-contain animate-[float_3s_ease-in-out_infinite] hover:scale-110 transition-transform duration-300 drop-shadow-2xl"
+            className="w-1/2 max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg xl:max-w-xl object-contain animate-[float_3s_ease-in-out_infinite] hover:scale-110 transition-transform duration-300 drop-shadow-2xl"
           />
           <img 
             src="https://png.pngtree.com/png-vector/20240322/ourmid/pngtree-opened-book-open-book-with-pages-fluttering-png-image_12187506.png" 
             alt="Open glowing book" 
-            className="w-[48%] max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl object-contain animate-[float_4s_ease-in-out_0.8s_infinite] hover:scale-110 transition-transform duration-300 drop-shadow-2xl"
+            className="w-1/2 max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg xl:max-w-xl object-contain animate-[float_4s_ease-in-out_0.8s_infinite] hover:scale-110 transition-transform duration-300 drop-shadow-2xl"
           />
         </div>
 
